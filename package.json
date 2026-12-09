@@ -92,7 +92,7 @@
     "chalk": "^6.0.1",
     "chart.js": "^4.6.1",
     "chartjs-adapter-date-fns": "^3.0.0",
-    "colord": "^2.14.0",
+    "colord": "^2.14.1",
     "date-fns": "^4.4.0",
     "date-fns-tz": "^3.2.0",
     "debug": "^4.4.3",
