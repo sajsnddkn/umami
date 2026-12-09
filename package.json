@@ -77,7 +77,7 @@
   ],
   "dependencies": {
     "@clickhouse/client": "^1.25.0",
-    "@dicebear/core": "^10.7.0",
+    "@dicebear/core": "^11.2.0",
     "@dicebear/styles": "^10.6.0",
     "@playwright/test": "^1.65.1",
     "@prisma/adapter-pg": "^7.10.1",

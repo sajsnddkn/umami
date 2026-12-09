@@ -49,8 +49,8 @@ importers:
         specifier: ^1.25.0
         version: 1.25.0
       '@dicebear/core':
-        specifier: ^10.7.0
-        version: 10.7.0
+        specifier: ^11.2.0
+        version: 11.2.0
       '@dicebear/styles':
         specifier: ^10.6.0
         version: 10.6.0
@@ -947,8 +947,8 @@ packages:
   '@date-fns/tz@1.5.0':
     resolution: {integrity: sha512-lwYN/vDPeNRULcepoE/LO2Pgx+7/RV+S9ARfbc9lr2DtGkOD7pAiruHvbR1RX3Qyf6ja47EWJDMsNK5vK08DJg==}
 
-  '@dicebear/core@10.7.0':
-    resolution: {integrity: sha512-JUOzKOd8RUByJJo8ZL+C7YE/pvEsWewfpbWUmR8OIQZWv/PvUQHnohdevySC3icyyxe6EIU/8B/rQgA42us1QA==}
+  '@dicebear/core@11.2.0':
+    resolution: {integrity: sha512-OTZ6eDe+UZy1tK8D2a1vU+f2v4haua6hZ1NexDgBrVxSC6zsd17imnMKM8n05b90E2sXFW9WkqbSKV1Dmyx/aA==}
     engines: {node: '>=22.0.0'}
 
   '@dicebear/styles@10.6.0':
@@ -6418,7 +6418,7 @@ snapshots:
 
   '@date-fns/tz@1.5.0': {}
 
-  '@dicebear/core@10.7.0': {}
+  '@dicebear/core@11.2.0': {}
 
   '@dicebear/styles@10.6.0': {}
 
