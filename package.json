@@ -142,7 +142,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.8",
     "@eloqnt/cli": "^0.6.33",
-    "@netlify/plugin-nextjs": "^5.16.8",
+    "@netlify/plugin-nextjs": "^5.16.10",
     "@rollup/plugin-commonjs": "^29.0.3",
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-replace": "^6.0.3",
